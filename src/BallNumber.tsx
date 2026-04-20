@@ -1,6 +1,14 @@
-const BallNumber = () => {
+import type {PropsWithChildren} from "react";
+
+interface Props extends PropsWithChildren {
+    ball: number;
+}
+
+const BallNumber = (props: Props) => {
     return (
-        <div></div>
+        <div className='BallNumber'>
+            <h1 className='number'>{props.ball}</h1>
+        </div>
     )
 }
 
